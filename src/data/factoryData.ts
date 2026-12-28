@@ -62,10 +62,9 @@ export const HERO_BADGES = [
   },
 ];
 
-
 export const GALLERY_ITEMS: GalleryItem[] = [
   // ==========================================
-  // 1. كابسات بلوك (Block Machines) - 4 نماذج
+  // 1. كابسات بلوك (Block Machines) - 4 نماذج (20 صورة)
   // ==========================================
   {
     id: 'gal-kb-1',
@@ -74,21 +73,11 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     imageUrl: '/uploads/1.PNG',
     description: 'كابسة FAHME المتطورة أثناء خط تجميع وكبس البلوك المجوف والصلب داخل الورشة بمواصفات فولاذية متينة ونظام ضغط هيدروليكي عالي الكفاءة.',
     views: [
-      {
-        imageUrl: '/uploads/1.PNG',
-      },
-      {
-        imageUrl: '/uploads/2.PNG',
-      },
-      {
-        imageUrl: '/uploads/3.PNG',
-      },
-      {
-        imageUrl: '/uploads/4.PNG',
-      },
-      {
-        imageUrl: '/uploads/5.PNG',
-      },
+      { imageUrl: '/uploads/1.PNG' },
+      { imageUrl: '/uploads/2.PNG' },
+      { imageUrl: '/uploads/3.PNG' },
+      { imageUrl: '/uploads/4.PNG' },
+      { imageUrl: '/uploads/5.PNG' },
     ],
   },
   {
@@ -98,21 +87,11 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     imageUrl: '/uploads/6.PNG',
     description: 'ماكينة كبس وتفريغ قوية وسهلة الصيانة مصممة للعمل المتواصل في المعامل والمشاريع مع نظام اهتزاز ميكانيكي مضاعف.',
     views: [
-      {
-        imageUrl: '/uploads/6.PNG',
-      },
-      {
-        imageUrl: '/uploads/7.PNG',
-      },
-      {
-        imageUrl: '/uploads/8.PNG',
-      },
-      {
-        imageUrl: '/uploads/9.PNG',
-      },
-      {
-        imageUrl: '/uploads/10.JPG',
-      },
+      { imageUrl: '/uploads/6.PNG' },
+      { imageUrl: '/uploads/7.PNG' },
+      { imageUrl: '/uploads/8.PNG' },
+      { imageUrl: '/uploads/9.PNG' },
+      { imageUrl: '/uploads/10.JPG' },
     ],
   },
   {
@@ -122,21 +101,11 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     imageUrl: '/uploads/12.PNG',
     description: 'خط إنتاج كابسة بلوك وإنترلوك هيدروليكية متطورة ومصنعة في معمل حدادة فهمي بكركوك مع قادوس تغذية أزرق كبير وشاسيه متين لإنتاج البلوك عالي الصلابة.',
     views: [
-      {
-        imageUrl: '/uploads/12.PNG',
-      },
-      {
-        imageUrl: '/uploads/11.PNG',
-      },
-      {
-        imageUrl: '/uploads/13.PNG',
-      },
-      {
-        imageUrl: '/uploads/14.PNG',
-      },
-      {
-        imageUrl: '/uploads/15.PNG',
-      },
+      { imageUrl: '/uploads/12.PNG' },
+      { imageUrl: '/uploads/11.PNG' },
+      { imageUrl: '/uploads/13.PNG' },
+      { imageUrl: '/uploads/14.PNG' },
+      { imageUrl: '/uploads/15.PNG' },
     ],
   },
   {
@@ -146,221 +115,161 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     imageUrl: '/uploads/16.PNG',
     description: 'كابسة بلوك متطورة تم تجميعها وفحصها تحت أقصى أحمال الكبس والتشغيل الميداني في ساحة معمل حدادة فهمي بكركوك.',
     views: [
-      {
-        imageUrl: '/uploads/16.PNG',
-      },
-      {
-        imageUrl: '/uploads/17.PNG',
-      },
-      {
-        imageUrl: '/uploads/18.PNG',
-      },
-      {
-        imageUrl: '/uploads/19.PNG',
-      },
-      {
-        imageUrl: '/uploads/20.PNG',
-      },
+      { imageUrl: '/uploads/16.PNG' },
+      { imageUrl: '/uploads/17.PNG' },
+      { imageUrl: '/uploads/18.PNG' },
+      { imageUrl: '/uploads/19.PNG' },
+      { imageUrl: '/uploads/20.PNG' },
     ],
   },
 
   // ==========================================
-  // 2. قوالب كابسات (Block Molds) - 4 نماذج
+  // 2. قوالب كابسات (Block Molds) - 5 نماذج (3, 2, 3, 2, 3 = 13 صورة)
   // ==========================================
   {
     id: 'gal-qb-1',
     title: 'قوالب كابسات البلوك الفولاذية المعالجة حرارياً',
     category: 'قوالب كابسات',
-    imageUrl: '/src/assets/images/block_machine_press_mold_1791976398634.jpg',
+    imageUrl: '/uploads/51.PNG',
     description: 'ورشة الحدادة والخراطة الخاصة بمعمل حدادة فهمي لتصنيع قوالب البلوك المجوف والصلب بمقاسات هندسية دقيقة ومعالجة ضد الاحتكاك.',
     views: [
-      {
-        imageUrl: '/src/assets/images/block_machine_press_mold_1791976398634.jpg',
-      },
-      {
-        imageUrl: '/src/assets/images/hollow_concrete_blocks_1791653280342.jpg',
-      },
-      {
-        imageUrl: '/src/assets/images/hero_block_machine_1791653257579.jpg',
-      },
-      {
-        imageUrl: '/src/assets/images/block_machine_angle_side_1791976374427.jpg',
-      },
-      {
-        imageUrl: '/src/assets/images/block_machine_exit_conveyor_1791976427960.jpg',
-      },
+      { imageUrl: '/uploads/51.PNG' },
+      { imageUrl: '/uploads/52.PNG' },
+      { imageUrl: '/uploads/53.PNG' },
     ],
   },
   {
     id: 'gal-qb-2',
     title: 'قوالب حجر الإنترلوك والمقرنص الهندسي المتداخل',
     category: 'قوالب كابسات',
-    imageUrl: '/src/assets/images/interlock_pavers_blocks_1791653268909.jpg',
+    imageUrl: '/uploads/54.PNG',
     description: 'قوالب إنترلوك بأشكال هندسية متعددة (سداسي، زكزاك، حرف I، بلاط أرصفة) ذات تعشيق متين لمواقف السيارات والممرات والحدائق.',
     views: [
-      {
-        imageUrl: '/src/assets/images/interlock_pavers_blocks_1791653268909.jpg',
-      },
-      {
-        imageUrl: '/src/assets/images/block_machine_press_mold_1791976398634.jpg',
-      },
-      {
-        imageUrl: '/src/assets/images/hero_block_machine_1791653257579.jpg',
-      },
-      {
-        imageUrl: '/src/assets/images/block_machine_exit_conveyor_1791976427960.jpg',
-      },
-      {
-        imageUrl: '/src/assets/images/factory_yard_night_1791653290351.jpg',
-      },
+      { imageUrl: '/uploads/54.PNG' },
+      { imageUrl: '/uploads/55.PNG' },
     ],
   },
   {
     id: 'gal-qb-3',
     title: 'قوالب بردورات الأرصفة وحواف الطرق الخرسانية (Kerbstone)',
     category: 'قوالب كابسات',
-    imageUrl: '/src/assets/images/hollow_concrete_blocks_1791653280342.jpg',
+    imageUrl: '/uploads/56.PNG',
     description: 'قوالب فولاذية ثقيلة لصب وتشكيل بردورات الأرصفة وحواف الشوارع بحواف مشطوفة مطابقة للمواصفات القياسية للطرق والجسور.',
     views: [
-      {
-        imageUrl: '/src/assets/images/hollow_concrete_blocks_1791653280342.jpg',
-      },
-      {
-        imageUrl: '/src/assets/images/block_machine_press_mold_1791976398634.jpg',
-      },
-      {
-        imageUrl: '/src/assets/images/block_machine_angle_side_1791976374427.jpg',
-      },
-      {
-        imageUrl: '/src/assets/images/block_machine_exit_conveyor_1791976427960.jpg',
-      },
-      {
-        imageUrl: '/src/assets/images/factory_yard_night_1791653290351.jpg',
-      },
+      { imageUrl: '/uploads/56.PNG' },
+      { imageUrl: '/uploads/57.PNG' },
+      { imageUrl: '/uploads/58.PNG' },
     ],
   },
   {
     id: 'gal-qb-4',
     title: 'قوالب البلوك المصمت والهوردي العازل للأسقف الإنشائية',
     category: 'قوالب كابسات',
-    imageUrl: '/src/assets/images/block_machine_electric_panel_1791976449621.jpg',
+    imageUrl: '/uploads/59.PNG',
     description: 'قوالب هندسية لتصنيع بلوك الهوردي خفيف الوزن وبلوك الأساسات المصمت فائق التحمل للأبنية المتعددة الطوابق والجدران الحاملة.',
     views: [
-      {
-        imageUrl: '/src/assets/images/block_machine_electric_panel_1791976449621.jpg',
-      },
-      {
-        imageUrl: '/src/assets/images/block_machine_press_mold_1791976398634.jpg',
-      },
-      {
-        imageUrl: '/src/assets/images/hollow_concrete_blocks_1791653280342.jpg',
-      },
-      {
-        imageUrl: '/src/assets/images/hero_block_machine_1791653257579.jpg',
-      },
-      {
-        imageUrl: '/src/assets/images/factory_yard_night_1791653290351.jpg',
-      },
+      { imageUrl: '/uploads/59.PNG' },
+      { imageUrl: '/uploads/60.PNG' },
+    ],
+  },
+  {
+    id: 'gal-qb-5',
+    title: 'قوالب خاصة ومسبوكات حسب الطلب لخطوط الكبس',
+    category: 'قوالب كابسات',
+    imageUrl: '/uploads/61.PNG',
+    description: 'تصنيع قوالب مخصصة حسب مواصفات المشروع مع دقة عالية في اللحام والخراطة وعمر تشغيلي طويل.',
+    views: [
+      { imageUrl: '/uploads/61.PNG' },
+      { imageUrl: '/uploads/62.PNG' },
+      { imageUrl: '/uploads/63.PNG' },
     ],
   },
 
   // ==========================================
-  // 3. خباطات المركزية (Central Mixers) - 4 نماذج
+  // 3. خباطات المركزية (Central Mixers) - 6 نماذج (30 صورة)
   // ==========================================
   {
     id: 'gal-kh-1',
     title: 'محطة الخباطة المركزية وبرج الخلط الخرساني المتكامل',
     category: 'خباطات المركزية',
-    imageUrl: '/src/assets/images/concrete_batching_plant_1791656644910.jpg',
+    imageUrl: '/uploads/21.PNG',
     description: 'محطة خلط خرسانية أوتوماتيكية متكاملة مجهزة بميزان إلكتروني ومصاعد ركام لتغذية الكابسات وسيارات الخلط.',
     views: [
-      {
-        imageUrl: '/src/assets/images/concrete_batching_plant_1791656644910.jpg',
-      },
-      {
-        imageUrl: '/src/assets/images/concrete_mixer_pan_blades_1791976478048.jpg',
-      },
-      {
-        imageUrl: '/src/assets/images/aggregate_batching_hopper_1791976507451.jpg',
-      },
-      {
-        imageUrl: '/src/assets/images/factory_yard_night_1791653290351.jpg',
-      },
-      {
-        imageUrl: '/src/assets/images/hero_block_machine_1791653257579.jpg',
-      },
+      { imageUrl: '/uploads/21.PNG' },
+      { imageUrl: '/uploads/22.PNG' },
+      { imageUrl: '/uploads/23.PNG' },
+      { imageUrl: '/uploads/24.PNG' },
+      { imageUrl: '/uploads/25.PNG' },
     ],
   },
   {
     id: 'gal-kh-2',
     title: 'صوامع الأسمنت العمودية (سايلوات 50 - 100 طن) وملحقاتها',
     category: 'خباطات المركزية',
-    imageUrl: '/src/assets/images/aggregate_batching_hopper_1791976507451.jpg',
+    imageUrl: '/uploads/26.PNG',
     description: 'سايلوات أسمنت مصنعة من ألواح حديد سميكة مع حلزونات التفريغ (Screw Conveyors) وصمامات الأمان وفلاتر الغبار.',
     views: [
-      {
-        imageUrl: '/src/assets/images/aggregate_batching_hopper_1791976507451.jpg',
-      },
-      {
-        imageUrl: '/src/assets/images/concrete_batching_plant_1791656644910.jpg',
-      },
-      {
-        imageUrl: '/src/assets/images/concrete_mixer_pan_blades_1791976478048.jpg',
-      },
-      {
-        imageUrl: '/src/assets/images/factory_yard_night_1791653290351.jpg',
-      },
-      {
-        imageUrl: '/src/assets/images/hero_block_machine_1791653257579.jpg',
-      },
+      { imageUrl: '/uploads/26.PNG' },
+      { imageUrl: '/uploads/27.PNG' },
+      { imageUrl: '/uploads/28.PNG' },
+      { imageUrl: '/uploads/29.PNG' },
+      { imageUrl: '/uploads/30.PNG' },
     ],
   },
   {
     id: 'gal-kh-3',
     title: 'خلاطة الحوض الدائري وثنائية المحور المكثفة (Pan & Twin Shaft Mixer)',
     category: 'خباطات المركزية',
-    imageUrl: '/src/assets/images/concrete_mixer_pan_blades_1791976478048.jpg',
+    imageUrl: '/uploads/31.PNG',
     description: 'أحواض خلط خرسانية مزودة بشفرات وأذرع كشط فولاذية صلبة مضادة للتآكل لخلط الخرسانة الجافة والرطبة بتجانس فائق.',
     views: [
-      {
-        imageUrl: '/src/assets/images/concrete_mixer_pan_blades_1791976478048.jpg',
-      },
-      {
-        imageUrl: '/src/assets/images/aggregate_batching_hopper_1791976507451.jpg',
-      },
-      {
-        imageUrl: '/src/assets/images/concrete_batching_plant_1791656644910.jpg',
-      },
-      {
-        imageUrl: '/src/assets/images/factory_yard_night_1791653290351.jpg',
-      },
-      {
-        imageUrl: '/src/assets/images/hero_block_machine_1791653257579.jpg',
-      },
+      { imageUrl: '/uploads/31.PNG' },
+      { imageUrl: '/uploads/32.PNG' },
+      { imageUrl: '/uploads/33.PNG' },
+      { imageUrl: '/uploads/34.PNG' },
+      { imageUrl: '/uploads/35.PNG' },
     ],
   },
   {
     id: 'gal-kh-4',
     title: 'منظومة سيور النقل الثقيلة وقواديس وزن الركام الأوتوماتيكية',
     category: 'خباطات المركزية',
-    imageUrl: '/src/assets/images/concrete_batching_plant_1791656644910.jpg',
+    imageUrl: '/uploads/36.PNG',
     description: 'خطوط نقل بالسيور المطاطية المتينة مع قواديس التغذية الرقمية لضبط عيارات الرمل والحصى والأسمنت بأعلى دقة.',
     views: [
-      {
-        imageUrl: '/src/assets/images/concrete_batching_plant_1791656644910.jpg',
-      },
-      {
-        imageUrl: '/src/assets/images/aggregate_batching_hopper_1791976507451.jpg',
-      },
-      {
-        imageUrl: '/src/assets/images/concrete_mixer_pan_blades_1791976478048.jpg',
-      },
-      {
-        imageUrl: '/src/assets/images/factory_yard_night_1791653290351.jpg',
-      },
-      {
-        imageUrl: '/src/assets/images/hero_block_machine_1791653257579.jpg',
-      },
+      { imageUrl: '/uploads/36.PNG' },
+      { imageUrl: '/uploads/37.PNG' },
+      { imageUrl: '/uploads/38.PNG' },
+      { imageUrl: '/uploads/39.PNG' },
+      { imageUrl: '/uploads/40.PNG' },
+    ],
+  },
+  {
+    id: 'gal-kh-5',
+    title: 'محطة خلط خرسانية متحركة للمشاريع الميدانية',
+    category: 'خباطات المركزية',
+    imageUrl: '/uploads/41.PNG',
+    description: 'محطة خلط مدمجة وسريعة التركيب مناسبة للمشاريع المتنقلة مع دقة عالية في وزن المواد.',
+    views: [
+      { imageUrl: '/uploads/41.PNG' },
+      { imageUrl: '/uploads/42.PNG' },
+      { imageUrl: '/uploads/43.PNG' },
+      { imageUrl: '/uploads/44.PNG' },
+      { imageUrl: '/uploads/45.PNG' },
+    ],
+  },
+  {
+    id: 'gal-kh-6',
+    title: 'نظام تحكم إلكتروني وبوابات تفريغ للخباطات المركزية',
+    category: 'خباطات المركزية',
+    imageUrl: '/uploads/46.PNG',
+    description: 'لوحة تحكم رقمية متكاملة لإدارة دورات الخلط والوزن وحفظ وصفات الخرسانة.',
+    views: [
+      { imageUrl: '/uploads/46.PNG' },
+      { imageUrl: '/uploads/47.PNG' },
+      { imageUrl: '/uploads/48.PNG' },
+      { imageUrl: '/uploads/49.PNG' },
+      { imageUrl: '/uploads/50.PNG' },
     ],
   },
 ];
